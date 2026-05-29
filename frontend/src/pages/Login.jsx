@@ -184,13 +184,13 @@ const Login = () => {
     try {
       
 
-      await api.post("/auth/login", {
+      await api.post("api/auth/login", {
         email,
         password,
       });
 
       const me = await api.get(
-        "/auth/me"
+        "api/auth/me"
       );
 
       setUser(me.data.user);
@@ -410,6 +410,7 @@ const Login = () => {
                 <EyeOff size={18} />
               )}
             </button>
+            
           </div>
         </div>
 
@@ -429,6 +430,9 @@ const Login = () => {
             {error}
           </div>
         )}
+
+
+       <Link to={'/forgot-password'} className="text-sm hover:text-cyan-300 cursor-pointer"> Forgot Password? </Link>
 
         {/* Submit */}
         <button

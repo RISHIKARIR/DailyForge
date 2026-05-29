@@ -13,6 +13,7 @@ import NotFound from "./pages/NotFound.jsx";
 import About from "./pages/About.jsx";
 import Profile from './pages/Profile.jsx';
 import ScrollToTop from "./components/ScrollToTop.jsx";
+import Forgot from "./pages/Forgot.jsx";
 
 const AuthLayout = ({ children }) => (
   <div className="min-h-[calc(100vh-3.75rem)] flex items-center justify-center px-4">
@@ -26,9 +27,10 @@ const App = () => {
       <Navbar />
       <main className="app-bg min-h-screen pt-15 flex flex-col">
         <Routes>
-          <Route path="/"       element={<PublicRoute><AuthLayout><Login /></AuthLayout></PublicRoute>} />
+          <Route path="/"     element={<PublicRoute><AuthLayout><Login /></AuthLayout></PublicRoute>} />
           <Route path="/login"  element={<PublicRoute><AuthLayout><Login /></AuthLayout></PublicRoute>} />
           <Route path="/signup" element={<PublicRoute><AuthLayout><Signup /></AuthLayout></PublicRoute>} />
+          <Route path="/Forgot-password"  element={<PublicRoute><AuthLayout><Forgot /></AuthLayout></PublicRoute>} />
           <Route path="/about"  element={<AuthLayout><About /></AuthLayout>} />
           <Route
             path="/dashboard"

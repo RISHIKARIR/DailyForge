@@ -8,6 +8,9 @@ import {
   updateProfile,
   logout,
   googleLogin,
+  forgot,
+  verifyOtp,
+  setNewPassword
 } from "../controllers/authController.js";
 
 import { authMiddleware } from "../middlewares/authMiddleware.js";
@@ -38,4 +41,15 @@ authRouter.patch('/profile', authMiddleware, updateProfile);
 
 // Route for logout
 authRouter.post('/logout', logout);
+
+
+// Route for forgot password
+authRouter.post('/forgot',forgot)
+authRouter.post("/verify-otp",verifyOtp);
+authRouter.put("/change-password",setNewPassword)
+
+
+
+
+
 

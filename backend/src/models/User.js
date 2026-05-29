@@ -13,4 +13,6 @@ const userSchema = mongoose.Schema(
 // User schema model
 const userModel = mongoose.model("User", userSchema);
 
+
+
 export default userModel;
